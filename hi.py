@@ -1,1 +1,1 @@
-print("who the fk are u want")
+print("what the fk are u want")
